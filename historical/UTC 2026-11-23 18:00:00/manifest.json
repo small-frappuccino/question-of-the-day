@@ -1,0 +1,20 @@
+{
+  "backup_id": "7ee2a4b4ddec478eaa2825c3bae9e9dc",
+  "dataset": "qotd",
+  "engine": "sqlite",
+  "files": {
+    "qotd.sqlite3": {
+      "bytes": 73728,
+      "sha256": "9b4328448601f6f7622cfb76ce24c7118cbe125e92983bad4005c105f51e3cc2"
+    }
+  },
+  "folder": "UTC 2026-11-23 18:00:00",
+  "format_version": 1,
+  "sequence": 68,
+  "snapshot_finished_utc": "2026-11-23T18:00:00.848896Z",
+  "snapshot_started_utc": "2026-11-23T18:00:00.816915Z",
+  "sqlite_library_version": "3.45.1",
+  "tool": "bot-tools.sqlite-backup",
+  "tool_version": "0.1.0",
+  "user_version": 2
+}

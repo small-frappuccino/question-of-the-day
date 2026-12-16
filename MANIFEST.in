@@ -1,0 +1,2 @@
+include CONTRACT.md LEGACY-ANALYSIS.md uv.lock
+recursive-include tests *.py *.sql
